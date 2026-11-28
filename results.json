@@ -4620,5 +4620,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16381,
+    "original_text": "JUST IN: Binance founder CZ explores legal action against Netflix over its FTX crypto series, saying it portrays him as the villain and Sam Bankman-Fried as the good guy.\n\n@WatcherGuru",
+    "caption": "Binance founder CZ explores legal action against Netflix over its FTX crypto series, saying it portrays him as the villain and Sam Bankman-Fried as the good guy.",
+    "date": "2026-11-28 17:00:52",
+    "status": "published",
+    "zernio_post_id": "6b0b08c81a277a4c637ef70a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2126723038666195318",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgSvjPojN2H",
+        "error": null
+      }
+    }
   }
 ]
