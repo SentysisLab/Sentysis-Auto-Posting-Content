@@ -4640,5 +4640,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16383,
+    "original_text": "JUST IN: Bitcoin 'Fear & Greed Index' falls to 10, extreme fear.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Bitcoin 'Fear & Greed Index' falls to 10, extreme fear.\n\n📰",
+    "date": "2026-11-28 18:00:51",
+    "status": "published",
+    "zernio_post_id": "6b0b16d438f431fd947cd9d6",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2126738121190490522",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgS2ZU1Dhdk",
+        "error": null
+      }
+    }
   }
 ]
