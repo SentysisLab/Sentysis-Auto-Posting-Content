@@ -4680,5 +4680,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16385,
+    "original_text": "Trump family crypto projects since launching:\n\n$MELANIA: -99.4%\n$TRUMP: -88.2%\n$WLFI: -94.0%\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Trump family crypto projects since launching:\n\n$MELANIA: -99.4%\n$TRUMP: -88.2%\n$WLFI: -94.0%\n\n📰",
+    "date": "2026-11-28 21:00:48",
+    "status": "published",
+    "zernio_post_id": "6b0b4102db7c01143f98bae0",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2126783410559447287",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgTLBOjgsvx",
+        "error": null
+      }
+    }
   }
 ]
