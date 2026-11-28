@@ -4660,5 +4660,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16384,
+    "original_text": "JUST IN: 🇺🇸 President Trump says the SEC will soon require \"AI\" to be referred to as \"Super Intelligence.\"\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Trump says the SEC will soon require \"AI\" to be referred to as \"Super Intelligence.\"\n\n📰",
+    "date": "2026-11-28 20:00:45",
+    "status": "published",
+    "zernio_post_id": "6b0b32eda1a9dcd093490911",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2126768283181301871",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgTEHHMEY6I",
+        "error": null
+      }
+    }
   }
 ]
