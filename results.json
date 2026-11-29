@@ -4820,5 +4820,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16397,
+    "original_text": "JUST IN: 🇺🇸🇨🇳 President Trump says China should not have access to Nvidia $NVDA Blackwell AI chips.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸🇨🇳 President Trump says China should not have access to Nvidia $NVDA Blackwell AI chips.\n\n📰",
+    "date": "2026-11-29 22:00:42",
+    "status": "published",
+    "zernio_post_id": "6b0ca08b40640214471a47c3",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127160860376199628",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgV2ogrF4s4",
+        "error": null
+      }
+    }
   }
 ]
