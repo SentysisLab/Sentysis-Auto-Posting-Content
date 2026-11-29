@@ -4740,5 +4740,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16391,
+    "original_text": "JUST IN: 🇮🇷 Iran's currency collapses to another new all-time low.\n\nThe rial is effectively worthless against the US dollar.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇮🇷 Iran's currency collapses to another new all-time low.\n\nThe rial is effectively worthless against the US dollar.\n\n📰",
+    "date": "2026-11-29 16:00:47",
+    "status": "published",
+    "zernio_post_id": "6b0c4c3116919062139e75a6",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127070304933396587",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgVNdoEl28L",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16393,
+    "original_text": "JUST IN: 🇺🇸 Democrats plan to close major tax loophole widely used by billionaires, known as grantor retained annuity trusts (GRATs).\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Democrats plan to close major tax loophole widely used by billionaires, known as grantor retained annuity trusts (GRATs).\n\n📰",
+    "date": "2026-11-29 16:01:16",
+    "status": "published",
+    "zernio_post_id": "6b0c4c4daf6a6d9fd636a53c",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127070404351058234",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgVNf9YDmrC",
+        "error": null
+      }
+    }
   }
 ]
