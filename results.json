@@ -4780,5 +4780,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16394,
+    "original_text": "JUST IN: 🇨🇳 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇨🇳 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.\n\n📰",
+    "date": "2026-11-29 17:00:49",
+    "status": "published",
+    "zernio_post_id": "6b0c5a44abb0c8ad93ae6105",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127085417790914855",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgVUWItCovW",
+        "error": null
+      }
+    }
   }
 ]
