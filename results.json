@@ -4800,5 +4800,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16396,
+    "original_text": "JUST IN: Trump family's crypto project World Liberty Financial $WLFI continues to crash, now down over 63% in the past week.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Trump family's crypto project World Liberty Financial $WLFI continues to crash, now down over 63% in the past week.\n\n📰",
+    "date": "2026-11-29 18:00:49",
+    "status": "published",
+    "zernio_post_id": "6b0c6853f0e248dad8277aa2",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127100501627969727",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgVbOlhjB2a",
+        "error": null
+      }
+    }
   }
 ]
