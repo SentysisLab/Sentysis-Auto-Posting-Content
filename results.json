@@ -4700,5 +4700,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16388,
+    "original_text": "JUST IN: Elon Musk's X is testing an \"Undo Refresh\" button to recover posts that disappear after refreshing your feed.\n\n@WatcherGuru",
+    "caption": "Elon Musk's X is testing an \"Undo Refresh\" button to recover posts that disappear after refreshing your feed.",
+    "date": "2026-11-29 01:01:02",
+    "status": "published",
+    "zernio_post_id": "6b0b7951ad440a58eb9d32ef",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2126843869455106222",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgTmgOyCLCk",
+        "error": null
+      }
+    }
   }
 ]
