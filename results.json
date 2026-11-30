@@ -5147,5 +5147,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16422,
+    "original_text": "JUST IN: 🇺🇸 Democrats expected to investigate Trump family's World Liberty Financial $WLFI cryptocurrency after it crashed 69% in a week.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Democrats expected to investigate Trump family's World Liberty Financial $WLFI cryptocurrency after it crashed 69% in a week.\n\n📰",
+    "date": "2026-11-30 20:00:53",
+    "status": "published",
+    "zernio_post_id": "6b0dd5f879b0c7c6411bc813",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127493114558398772",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYNv6PCPDV",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16424,
+    "original_text": "JUST IN: 🇮🇷🇺🇸 Iran threatens to strike AI data centers if the US resumes the war, warning the \"greatest economic crisis of the century will begin in the United States.\"\n\n\"The US capital market will suffer a massive collapse.\"\n\n@WatcherGuru",
+    "caption": "🇮🇷🇺🇸 Iran threatens to strike AI data centers if the US resumes the war, warning the \"greatest economic crisis of the century will begin in the United States.\"\n\n\"The US capital market will suffer a massive collapse.\"",
+    "date": "2026-11-30 20:01:34",
+    "status": "published",
+    "zernio_post_id": "6b0dd61e335c6bd0a6cf3598",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127493264353689995",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYNyy8DNi8",
+        "error": null
+      }
+    }
   }
 ]
