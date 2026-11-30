@@ -4900,5 +4900,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16402,
+    "original_text": "JUST IN: 🇭🇰 Binance to launch 24/7 trading of tokenized Hong Kong stocks and ETFs using $USDC on December 1st.\n\n@WatcherGuru",
+    "caption": "🇭🇰 Binance to launch 24/7 trading of tokenized Hong Kong stocks and ETFs using $USDC on December 1st.",
+    "date": "2026-11-30 11:00:51",
+    "status": "published",
+    "zernio_post_id": "6b0d57645d98d1ca6cd9eb3c",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127357189782180264",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXP6koDB12",
+        "error": null
+      }
+    }
   }
 ]
