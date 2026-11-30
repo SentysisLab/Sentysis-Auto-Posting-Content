@@ -4940,5 +4940,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16404,
+    "original_text": "JUST IN: 🇷🇺 Russia's largest bank Sberbank adds crypto wallet to mobile app. \n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇷🇺 Russia's largest bank Sberbank adds crypto wallet to mobile app. \n\n📰",
+    "date": "2026-11-30 15:00:52",
+    "status": "published",
+    "zernio_post_id": "6b0d8fa5323d7dbf704915aa",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127417592444772568",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXrYhxCCCW",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16405,
+    "original_text": "JUST IN: 🇺🇸 $4 trillion Goldman Sachs says hedge funds are buying stocks again.\n\n@WatcherGuru",
+    "caption": "🇺🇸 $4 trillion Goldman Sachs says hedge funds are buying stocks again.",
+    "date": "2026-11-30 15:01:13",
+    "status": "published",
+    "zernio_post_id": "6b0d8fbc96ed4e5f05ec35b7",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127417698401366149",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXrccmjPMM",
+        "error": null
+      }
+    }
   }
 ]
