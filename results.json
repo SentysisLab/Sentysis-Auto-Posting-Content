@@ -5187,5 +5187,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16425,
+    "original_text": "JUST IN: Robinhood $HOOD to launch stock and ETF trading on weekends starting in January 2027.\n\n@WatcherGuru",
+    "caption": "Robinhood $HOOD to launch stock and ETF trading on weekends starting in January 2027.",
+    "date": "2026-11-30 22:00:45",
+    "status": "published",
+    "zernio_post_id": "6b0df20d99d971ca29c10f61",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127523257695756760",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYbbrKCjlZ",
+        "error": null
+      }
+    }
   }
 ]
