@@ -4860,5 +4860,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16399,
+    "original_text": "Exactly 4 years ago today, OpenAI unveiled ChatGPT, sparking the biggest AI race in history.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Exactly 4 years ago today, OpenAI unveiled ChatGPT, sparking the biggest AI race in history.\n\n📰",
+    "date": "2026-11-30 06:00:57",
+    "status": "published",
+    "zernio_post_id": "6b0d111be04b238a2035f7bc",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127281731615023188",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgWtn0UitnN",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16401,
+    "original_text": "JUST IN: Ripple's lending system secures enough votes to add interest payments to the XRP Ledger.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Ripple's lending system secures enough votes to add interest payments to the XRP Ledger.\n\n📰",
+    "date": "2026-11-30 06:01:37",
+    "status": "published",
+    "zernio_post_id": "6b0d1141b9b26eaa059672a3",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127281882509279586",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgWtqyEAmPZ",
+        "error": null
+      }
+    }
   }
 ]
