@@ -4920,5 +4920,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16403,
+    "original_text": "JUST IN: Michael Saylor's 'Strategy' buys 1,195 Bitcoin worth $71 million.\n\n@WatcherGuru",
+    "caption": "Michael Saylor's 'Strategy' buys 1,195 Bitcoin worth $71 million.",
+    "date": "2026-11-30 13:00:48",
+    "status": "published",
+    "zernio_post_id": "6b0d7380eaaae14078287304",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127387375366000808",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXdpByjAg1",
+        "error": null
+      }
+    }
   }
 ]
