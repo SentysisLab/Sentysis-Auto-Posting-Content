@@ -4980,5 +4980,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16407,
+    "original_text": "JUST IN: 🇩🇪 Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇩🇪 Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.\n\n📰",
+    "date": "2026-11-30 16:00:46",
+    "status": "published",
+    "zernio_post_id": "6b0d9dae86724248f82947dc",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127432663032123625",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXyPDCCOyk",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16409,
+    "original_text": "JUST IN: Anthropic CEO Dario Amodei calls for governments to limit how fast AI can improve itself, warning humans could lose control.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Anthropic CEO Dario Amodei calls for governments to limit how fast AI can improve itself, warning humans could lose control.\n\n📰",
+    "date": "2026-11-30 16:01:06",
+    "status": "published",
+    "zernio_post_id": "6b0d9dc5d8d405a640bb8826",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127432767797375204",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgXyS7hDQCB",
+        "error": null
+      }
+    }
   }
 ]
