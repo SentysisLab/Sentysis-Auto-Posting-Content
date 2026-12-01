@@ -5207,5 +5207,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16427,
+    "original_text": "JUST IN: Trump Media sells Bitcoin to pay off $1,000,000,000 debt.\n\n@WatcherGuru",
+    "caption": "Trump Media sells Bitcoin to pay off $1,000,000,000 debt.",
+    "date": "2026-12-01 00:00:52",
+    "status": "published",
+    "zernio_post_id": "6b0e0e343283724544ba06df",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127553486292168929",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYpLojjDSa",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16428,
+    "original_text": "JUST IN: Anthropic's unreleased Claude AI model officially discovers theoretical attack on encryption designed to resist quantum computers.\n\n@WatcherGuru",
+    "caption": "Anthropic's unreleased Claude AI model officially discovers theoretical attack on encryption designed to resist quantum computers.",
+    "date": "2026-12-01 00:01:05",
+    "status": "published",
+    "zernio_post_id": "6b0e0e42521a4a8f4d6cb1a6",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127553543229911205",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYpNRVjC_L",
+        "error": null
+      }
+    }
   }
 ]
