@@ -5307,5 +5307,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16433,
+    "original_text": "JUST IN: 🇺🇸 President Trump reportedly serious about US government acquiring stake in Nvidia $NVDA.\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Trump reportedly serious about US government acquiring stake in Nvidia $NVDA.",
+    "date": "2026-12-01 12:00:55",
+    "status": "published",
+    "zernio_post_id": "6b0eb6f92b5d4efefbbaa93a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127734713754239114",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgZ7nEJCtaU",
+        "error": null
+      }
+    }
   }
 ]
