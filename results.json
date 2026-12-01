@@ -5287,5 +5287,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16432,
+    "original_text": "JUST IN: 🇷🇺 Russia's largest bank Sberbank conducts its first pilot cryptocurrency trades on the Moscow Exchange.\n\n@WatcherGuru",
+    "caption": "🇷🇺 Russia's largest bank Sberbank conducts its first pilot cryptocurrency trades on the Moscow Exchange.",
+    "date": "2026-12-01 07:00:48",
+    "status": "published",
+    "zernio_post_id": "6b0e70a03c8ac685afeac826",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127659165635997803",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgZZPHakWwQ",
+        "error": null
+      }
+    }
   }
 ]
