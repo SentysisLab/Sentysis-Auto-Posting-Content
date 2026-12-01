@@ -5541,5 +5541,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16449,
+    "original_text": "JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027.\n\n@WatcherGuru",
+    "caption": "Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027.",
+    "date": "2026-12-01 20:00:52",
+    "status": "published",
+    "zernio_post_id": "6b0f277725b51b395265af91",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127855497126510946",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgayirBCjEZ",
+        "error": null
+      }
+    }
   }
 ]
