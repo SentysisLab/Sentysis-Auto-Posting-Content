@@ -5501,5 +5501,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16446,
+    "original_text": "JUST IN: 🇺🇸 Democrat Ro Khanna has disclosed 4,787 stock trades since January 2025, more than any other member of Congress.\n\nSince 2015, he has reported more than 40,000 stock trades, with a total estimated trading volume exceeding $660,000,000\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Democrat Ro Khanna has disclosed 4,787 stock trades since January 2025, more than any other member of Congress.\n\nSince 2015, he has reported more than 40,000 stock trades, with a total estimated trading volume exceeding $660,000,000\n\n📰",
+    "date": "2026-12-01 18:00:57",
+    "status": "published",
+    "zernio_post_id": "6b0f0b5d46a3637de2320561",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127825328437366787",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgakzxuji47",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16448,
+    "original_text": "JUST IN: 🇯🇵 Fintertech becomes Japan's first registered lender to offer XRP-backed yen loans.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇯🇵 Fintertech becomes Japan's first registered lender to offer XRP-backed yen loans.\n\n📰",
+    "date": "2026-12-01 18:01:24",
+    "status": "published",
+    "zernio_post_id": "6b0f0b745fc64b04edc1d92d",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127825411329466532",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgak1jLEf0n",
+        "error": null
+      }
+    }
   }
 ]
