@@ -5561,5 +5561,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16451,
+    "original_text": "JUST IN: 🇺🇸 Banking industry urges Federal Reserve to ease restrictions on banks holding crypto stablecoins.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Banking industry urges Federal Reserve to ease restrictions on banks holding crypto stablecoins.\n\n📰",
+    "date": "2026-12-01 22:00:42",
+    "status": "published",
+    "zernio_post_id": "6b0f438aa4dda870f082823d",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127885633293009105",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgbAOMCjs3D",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16452,
+    "original_text": "JUST IN: Nvidia $NVDA executive Kimberly Powell who had affair with CEO Jensen Huang is now on leave.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Nvidia $NVDA executive Kimberly Powell who had affair with CEO Jensen Huang is now on leave.\n\n📰",
+    "date": "2026-12-01 22:00:56",
+    "status": "published",
+    "zernio_post_id": "6b0f439ac302fa0fb5a1be91",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127885708345909462",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgbARRzoYuQ",
+        "error": null
+      }
+    }
   }
 ]
