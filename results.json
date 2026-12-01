@@ -5461,5 +5461,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16444,
+    "original_text": "JUST IN: 🇺🇸 President Trump to sign major trade deal today.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Trump to sign major trade deal today.\n\n📰",
+    "date": "2026-12-01 17:00:50",
+    "status": "published",
+    "zernio_post_id": "6b0efd4294153b455f41573a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127810168939217297",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgad56WjJsP",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16445,
+    "original_text": "JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang tells President Trump he has two \"unbelievable\" chips coming. \n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Nvidia $NVDA CEO Jensen Huang tells President Trump he has two \"unbelievable\" chips coming. \n\n📰",
+    "date": "2026-12-01 17:01:02",
+    "status": "published",
+    "zernio_post_id": "6b0efd4eca35df496d35c1e4",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127810220663468444",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgad7b0DQ1S",
+        "error": null
+      }
+    }
   }
 ]
