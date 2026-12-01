@@ -5347,5 +5347,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16436,
+    "original_text": "JUST IN: Visa says criminals are increasingly using AI to commit fraud and third-party cyberattacks. worldwide.\n\n@WatcherGuru",
+    "caption": "Visa says criminals are increasingly using AI to commit fraud and third-party cyberattacks. worldwide.",
+    "date": "2026-12-01 14:00:45",
+    "status": "published",
+    "zernio_post_id": "6b0ed30e196f6c253116326b",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127764852676427787",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaJTI9Aoh1",
+        "error": null
+      }
+    }
   }
 ]
