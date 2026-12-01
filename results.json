@@ -5327,5 +5327,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16435,
+    "original_text": "JUST IN: 🇷🇺 Russian President Putin says Russia is among the few countries developing a national cryptocurrency.\n\n@WatcherGuru",
+    "caption": "🇷🇺 Russian President Putin says Russia is among the few countries developing a national cryptocurrency.",
+    "date": "2026-12-01 13:00:52",
+    "status": "published",
+    "zernio_post_id": "6b0ec505c37f211e059abaf8",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127749782311485504",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaCclMiGxq",
+        "error": null
+      }
+    }
   }
 ]
