@@ -5267,5 +5267,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16431,
+    "original_text": "JUST IN: 🇨🇦 Canadian government hit by AI cyberattack, warns of service disruptions.\n\n@WatcherGuru",
+    "caption": "🇨🇦 Canadian government hit by AI cyberattack, warns of service disruptions.",
+    "date": "2026-12-01 03:00:49",
+    "status": "published",
+    "zernio_post_id": "6b0e3862b46ace215bcde640",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127598777712161111",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgY9xn2iCsc",
+        "error": null
+      }
+    }
   }
 ]
