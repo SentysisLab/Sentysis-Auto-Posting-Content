@@ -5414,5 +5414,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16441,
+    "original_text": "JUST IN: Central banks are concerned that cyberattacks could shut down the world's major payment systems and cause severe economic damage.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Central banks are concerned that cyberattacks could shut down the world's major payment systems and cause severe economic damage.\n\n📰",
+    "date": "2026-12-01 16:00:53",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16442,
+    "original_text": "JUST IN: 🇷🇺 Russian President Putin says \"digital currencies are becoming an important element of the modern financial system.\"\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇷🇺 Russian President Putin says \"digital currencies are becoming an important element of the modern financial system.\"\n\n📰",
+    "date": "2026-12-01 16:00:53",
+    "status": "published",
+    "zernio_post_id": "6b0eef3553fc1b5ae0db7d2f",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127795083378381257",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaXC-eDUhC",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16443,
+    "original_text": "JUST IN: 🇺🇸 President Donald Trump's cryptocurrency $TRUMP surges 30% in the past 24 hours.\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Donald Trump's cryptocurrency $TRUMP surges 30% in the past 24 hours.",
+    "date": "2026-12-01 16:01:10",
+    "status": "published",
+    "zernio_post_id": "6b0eef48493d88f85ec29700",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127795166064824663",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaXFWKF22J",
+        "error": null
+      }
+    }
   }
 ]
