@@ -5367,5 +5367,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16437,
+    "original_text": "JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang says winning the global AI race is critical to US national security.\n\n@WatcherGuru",
+    "caption": "🇺🇸 Nvidia $NVDA CEO Jensen Huang says winning the global AI race is critical to US national security.",
+    "date": "2026-12-01 15:00:53",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16439,
+    "original_text": "JUST IN: $7.8 trillion Fidelity files to register a Hyperliquid $HYPE fund in Delaware.\n\n@WatcherGuru",
+    "caption": "$7.8 trillion Fidelity files to register a Hyperliquid $HYPE fund in Delaware.",
+    "date": "2026-12-01 15:00:53",
+    "status": "published",
+    "zernio_post_id": "6b0ee125b6859a7cb0dafac1",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127779980566311422",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaQLWvAoX0",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16440,
+    "original_text": "JUST IN: Binance says it is experiencing technical issues affecting withdrawals.\n\n\"We expect services to recover in approximately 45 minutes.\"\n\n@WatcherGuru",
+    "caption": "Binance says it is experiencing technical issues affecting withdrawals.\n\n\"We expect services to recover in approximately 45 minutes.\"",
+    "date": "2026-12-01 15:01:11",
+    "status": "published",
+    "zernio_post_id": "6b0ee138b48d26b99ee1d885",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127780059662479784",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgaQNtYDTJk",
+        "error": null
+      }
+    }
   }
 ]
