@@ -5247,5 +5247,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16429,
+    "original_text": "JUST IN: 🇺🇸 Americans spent a record $13,100,000,000 online for Black Friday this year.\n\n@WatcherGuru",
+    "caption": "🇺🇸 Americans spent a record $13,100,000,000 online for Black Friday this year.",
+    "date": "2026-12-01 01:00:50",
+    "status": "published",
+    "zernio_post_id": "6b0e1c445a38bc9686fbc464",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127568597056671880",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgYwFHBiP0x",
+        "error": null
+      }
+    }
   }
 ]
