@@ -5781,5 +5781,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16466,
+    "original_text": "JUST IN: 🇺🇸 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.\n\n@WatcherGuru",
+    "caption": "🇺🇸 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.",
+    "date": "2026-12-02 19:00:49",
+    "status": "published",
+    "zernio_post_id": "6b106ae88665ad057d0054d4",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128202783220220109",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdQcefDT9J",
+        "error": null
+      }
+    }
   }
 ]
