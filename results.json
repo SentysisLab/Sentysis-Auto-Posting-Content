@@ -5641,5 +5641,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16456,
+    "original_text": "JUST IN: JPMorgan CEO Jamie Dimon says he has \"extraordinary\" respect for Warren Buffett following news of his death.\n\n\"He taught us so much.\"\n\n@WatcherGuru",
+    "caption": "JPMorgan CEO Jamie Dimon says he has \"extraordinary\" respect for Warren Buffett following news of his death.\n\n\"He taught us so much.\"",
+    "date": "2026-12-02 02:00:48",
+    "status": "published",
+    "zernio_post_id": "6b0f7bd3efb6f09d06511593",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127946077252755894",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgbbvMXggp1",
+        "error": null
+      }
+    }
   }
 ]
