@@ -5741,5 +5741,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16463,
+    "original_text": "JUST IN: Instagram cracks down on AI-generated content, drastically reducing the reach of accounts that fail to disclose AI use.\n\nAccounts posting undisclosed AI-generated content will also be removed from the recommendations page.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Instagram cracks down on AI-generated content, drastically reducing the reach of accounts that fail to disclose AI use.\n\nAccounts posting undisclosed AI-generated content will also be removed from the recommendations page.\n\n📰",
+    "date": "2026-12-02 18:01:00",
+    "status": "published",
+    "zernio_post_id": "6b105cded8c49f9ab7be8995",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128187715237580996",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdJm2BDgF6",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16465,
+    "original_text": "JUST IN: 🇺🇸 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.\n\n📰",
+    "date": "2026-12-02 18:01:30",
+    "status": "published",
+    "zernio_post_id": "6b105cfa25fa54edce00200c",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128187822305587403",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdJpByih2a",
+        "error": null
+      }
+    }
   }
 ]
