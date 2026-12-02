@@ -5621,5 +5621,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16455,
+    "original_text": "Today, Warren Buffett passed away at age 96.\n\nBerkshire Hathaway $BRK was worth about $18 million when he took control in 1965.\n\nOver 60 years later, it's now worth over $1.2 trillion, a 6,600,000% increase.\n\nHe pledged to donate 99% of his fortune to charity.\n\nRip legend 💔\n\n@WatcherGuru",
+    "caption": "Today, Warren Buffett passed away at age 96.\n\nBerkshire Hathaway $BRK was worth about $18 million when he took control in 1965.\n\nOver 60 years later, it's now worth over $1.2 trillion, a 6,600,000% increase.\n\nHe pledged to donate 99% of his fortune to charity.\n\nRip legend 💔",
+    "date": "2026-12-02 01:00:49",
+    "status": "published",
+    "zernio_post_id": "6b0f6dc32c4fedad93b77ada",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127930993843540204",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgbU3CdxJoG",
+        "error": null
+      }
+    }
   }
 ]
