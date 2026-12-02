@@ -5601,5 +5601,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16454,
+    "original_text": "BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.\n\n📰 Details \n\n@WatcherGuru",
+    "caption": "Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.\n\n📰 Details",
+    "date": "2026-12-02 00:00:51",
+    "status": "published",
+    "zernio_post_id": "6b0f5fb4e82adb25c51fe8ce",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2127915880356982801",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgbN-jniClZ",
+        "error": null
+      }
+    }
   }
 ]
