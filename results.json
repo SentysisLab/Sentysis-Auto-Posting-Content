@@ -5721,5 +5721,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16462,
+    "original_text": "JUST IN: Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.\n\n@WatcherGuru",
+    "caption": "Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.",
+    "date": "2026-12-02 17:00:51",
+    "status": "published",
+    "zernio_post_id": "6b104ec3e14c87e14f9c6c94",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128172563058553184",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdCs_LjUde",
+        "error": null
+      }
+    }
   }
 ]
