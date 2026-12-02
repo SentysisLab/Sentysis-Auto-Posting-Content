@@ -5801,5 +5801,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16467,
+    "original_text": "JUST IN: 🇺🇸 Goldman Sachs sees signs of AI replacing US jobs.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Goldman Sachs sees signs of AI replacing US jobs.\n\n📰",
+    "date": "2026-12-02 20:00:48",
+    "status": "published",
+    "zernio_post_id": "6b1078f09b61708bbfd4c2e4",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128217847348207799",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdXS9QEXOx",
+        "error": null
+      }
+    }
   }
 ]
