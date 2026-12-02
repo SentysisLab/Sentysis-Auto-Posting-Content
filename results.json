@@ -5681,5 +5681,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16459,
+    "original_text": "JUST IN: 🇺🇸 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.\n\n📰",
+    "date": "2026-12-02 15:00:59",
+    "status": "published",
+    "zernio_post_id": "6b1032ac780f86df11e37291",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128142406679777556",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgc0_ebAGrS",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16460,
+    "original_text": "JUST IN: 🇺🇸 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.\n\nhttps://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇺🇸 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.",
+    "date": "2026-12-02 15:01:22",
+    "status": "published",
+    "zernio_post_id": "6b1032c4b68b128b3080d989",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128142506848120899",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgc1DC4jfQB",
+        "error": null
+      }
+    }
   }
 ]
