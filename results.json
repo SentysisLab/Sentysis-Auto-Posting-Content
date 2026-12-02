@@ -5821,5 +5821,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16468,
+    "original_text": "JUST IN: 🇺🇸 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.\n\n• Judicial\n• Executive\n• Legislative\n\n@WatcherGuru",
+    "caption": "🇺🇸 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.\n\n• Judicial\n• Executive\n• Legislative",
+    "date": "2026-12-02 21:00:47",
+    "status": "published",
+    "zernio_post_id": "6b1087007622d12022c2a1ab",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128232943642427583",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgdeKWUDBWS",
+        "error": null
+      }
+    }
   }
 ]
