@@ -5661,5 +5661,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16458,
+    "original_text": "JUST IN: Apple $AAPL replaces its homepage with a tribute to Warren Buffett.\n\n@WatcherGuru",
+    "caption": "Apple $AAPL replaces its homepage with a tribute to Warren Buffett.",
+    "date": "2026-12-02 14:00:54",
+    "status": "published",
+    "zernio_post_id": "6b102498edf34888e1dea22f",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128127293276958751",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgcuHeqkY71",
+        "error": null
+      }
+    }
   }
 ]
