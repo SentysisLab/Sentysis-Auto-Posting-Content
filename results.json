@@ -6296,5 +6296,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16505,
+    "original_text": "JUST IN: 🇺🇸 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"",
+    "date": "2026-12-03 17:00:54",
+    "status": "published",
+    "zernio_post_id": "6b11a0460a008cc2176f3e30",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128534962760561061",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfngL-kdCo",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16506,
+    "original_text": "JUST IN: 59% chance Bitcoin falls below $50,000 by the end of this month.\n\n@WatcherGuru",
+    "caption": "59% chance Bitcoin falls below $50,000 by the end of this month.",
+    "date": "2026-12-03 17:01:11",
+    "status": "published",
+    "zernio_post_id": "6b11a059a74633377f0773a6",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128535050878632347",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfnkH8iKBW",
+        "error": null
+      }
+    }
   }
 ]
