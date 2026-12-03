@@ -6035,5 +6035,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16484,
+    "original_text": "JUST IN: Bitcoin falls under $56,000\n\n@WatcherGuru",
+    "caption": "Bitcoin falls under $56,000",
+    "date": "2026-12-03 08:00:50",
+    "status": "published",
+    "zernio_post_id": "6b1121b32fc816f1a5d9d828",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128399056250499228",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgeps3FEYpL",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16485,
+    "original_text": "JUST IN: Solana to add post-quantum cryptography and security to its mainnet by March, 2027.\n\n❗Source: WG News Terminal",
+    "caption": "Solana to add post-quantum cryptography and security to its mainnet by March, 2027.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 08:01:12",
+    "status": "published",
+    "zernio_post_id": "6b1121c81340a986b0cdc128",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128399140753191021",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgepvRGiGqE",
+        "error": null
+      }
+    }
   }
 ]
