@@ -5881,5 +5881,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16472,
+    "original_text": "JUST IN: 🇨🇳🇺🇸 China rejects calls by OpenAI and Anthropic to slow down AI development.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "🇨🇳🇺🇸 China rejects calls by OpenAI and Anthropic to slow down AI development.\n\n📰",
+    "date": "2026-12-03 02:00:48",
+    "status": "published",
+    "zernio_post_id": "6b10cd5035c1004a7cdeed5c",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128308444645986312",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgeAfpXCiP1",
+        "error": null
+      }
+    }
   }
 ]
