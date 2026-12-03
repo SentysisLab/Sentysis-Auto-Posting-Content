@@ -6155,5 +6155,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16491,
+    "original_text": "JUST IN: Crypto continues to crash\n\n$BTC falls under $51,000\n$ETH falls under $1,500\n$XRP falls under $0.86\n$SOL falls under $63\n\n$760,000,000 in leveraged cryptocurrency positions liquidated in the past 4 hours.\n\n@WatcherGuru",
+    "caption": "Crypto continues to crash\n\n$BTC falls under $51,000\n$ETH falls under $1,500\n$XRP falls under $0.86\n$SOL falls under $63\n\n$760,000,000 in leveraged cryptocurrency positions liquidated in the past 4 hours.",
+    "date": "2026-12-03 14:01:03",
+    "status": "published",
+    "zernio_post_id": "6b11762447fee9a0f6fffbc4",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128489737069429186",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfS9kIDp99",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16495,
+    "original_text": "JUST IN: 🇺🇸 Senator Elizabeth Warren says she won't tell people not to worry about Bitcoin.\n\n@WatcherGuru",
+    "caption": "🇺🇸 Senator Elizabeth Warren says she won't tell people not to worry about Bitcoin.",
+    "date": "2026-12-03 14:01:48",
+    "status": "published",
+    "zernio_post_id": "6b11764e029479316764ec81",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128489906867413017",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfTCYqCMdL",
+        "error": null
+      }
+    }
   }
 ]
