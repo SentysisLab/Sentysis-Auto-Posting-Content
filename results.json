@@ -5901,5 +5901,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16473,
+    "original_text": "JUST IN: Ethereum founder Vitalik Buterin calls to end \"vagueposting\" cryptography breakthroughs.\n\n@WatcherGuru",
+    "caption": "Ethereum founder Vitalik Buterin calls to end \"vagueposting\" cryptography breakthroughs.",
+    "date": "2026-12-03 03:00:51",
+    "status": "published",
+    "zernio_post_id": "6b10db631d76632da1665faf",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128323556073214143",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgeHXacjH9n",
+        "error": null
+      }
+    }
   }
 ]
