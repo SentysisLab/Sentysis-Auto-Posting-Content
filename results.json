@@ -6075,5 +6075,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16486,
+    "original_text": "JUST IN: Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n@WatcherGuru",
+    "caption": "Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.",
+    "date": "2026-12-03 10:00:56",
+    "status": "published",
+    "zernio_post_id": "6b113ddbf9c01f48c8846b02",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128429295840219273",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dge3gDLiuZS",
+        "error": null
+      }
+    }
   }
 ]
