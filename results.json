@@ -6195,5 +6195,59 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16497,
+    "original_text": "JUST IN: 🇺🇸 Gemini crypto exchange co-founder Tyler Winklevoss says both spreading fear through vague posts and falling for it are reckless.\n\n@WatcherGuru",
+    "caption": "🇺🇸 Gemini crypto exchange co-founder Tyler Winklevoss says both spreading fear through vague posts and falling for it are reckless.",
+    "date": "2026-12-03 15:00:55",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16498,
+    "original_text": "JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.\n\n@WatcherGuru",
+    "caption": "Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.",
+    "date": "2026-12-03 15:00:55",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16499,
+    "original_text": "JUST IN: Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.\n\n@WatcherGuru",
+    "caption": "Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.",
+    "date": "2026-12-03 15:00:55",
+    "status": "published",
+    "zernio_post_id": "6b1184273c00d1e8a90bfa46",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128504767068430490",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfZxUFisqN",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16500,
+    "original_text": "JUST IN: Michael Saylor's 'Strategy' currently has a $19,700,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $10,700,000,000 unrealized loss on its ETH investment.\n\n@WatcherGuru",
+    "caption": "Michael Saylor's 'Strategy' currently has a $19,700,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $10,700,000,000 unrealized loss on its ETH investment.",
+    "date": "2026-12-03 15:01:18",
+    "status": "published",
+    "zernio_post_id": "6b118440553687276a81cd2b",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128504878238462024",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfZ1R8DWtc",
+        "error": null
+      }
+    }
   }
 ]
