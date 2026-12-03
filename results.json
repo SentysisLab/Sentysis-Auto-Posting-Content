@@ -6336,5 +6336,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16508,
+    "original_text": "JUST IN: Numerous Satoshi-era and decade-old Bitcoin wallets become active following NSA warning on quantum computing risks to cryptography.\n\n@WatcherGuru",
+    "caption": "Numerous Satoshi-era and decade-old Bitcoin wallets become active following NSA warning on quantum computing risks to cryptography.",
+    "date": "2026-12-03 18:00:49",
+    "status": "published",
+    "zernio_post_id": "6b11ae51619d9e83ed916d88",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128550039781789730",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfuW-6Fcah",
+        "error": null
+      }
+    }
   }
 ]
