@@ -6430,5 +6430,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16516,
+    "original_text": "JUST IN: OpenAI and Anthropic $ANT findings did not crack RSA-2048 encryption, FT reports.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "OpenAI and Anthropic $ANT findings did not crack RSA-2048 encryption, FT reports.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 21:00:53",
+    "status": "published",
+    "zernio_post_id": "6b11d88509532f08b2f38d3e",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128595361757307244",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggC-B_gNao",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16517,
+    "original_text": "JUST IN: JPMorgan says Bitcoin and gold could soon recover as traders begin closing short positions.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "JPMorgan says Bitcoin and gold could soon recover as traders begin closing short positions.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 21:01:06",
+    "status": "published",
+    "zernio_post_id": "6b11d893318931265be899b9",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128595412692992507",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggC_fnCpz2",
+        "error": null
+      }
+    }
   }
 ]
