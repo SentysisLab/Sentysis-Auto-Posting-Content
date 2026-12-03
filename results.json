@@ -6356,5 +6356,59 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16509,
+    "original_text": "JUST IN: 🇺🇸🇮🇷 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "🇺🇸🇮🇷 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 19:00:55",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16511,
+    "original_text": "JUST IN: Coinbase $COIN declares \"Code Red\" to accelerate cryptography protections against quantum computing threats.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "Coinbase $COIN declares \"Code Red\" to accelerate cryptography protections against quantum computing threats.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 19:00:55",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16512,
+    "original_text": "JUST IN: $XRP falls below $0.85 for the first time since November 2024.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "$XRP falls below $0.85 for the first time since November 2024.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 19:01:00",
+    "status": "published",
+    "zernio_post_id": "6b11bc6daeca0cdda95669d9",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128565194007716128",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgf1SuWDoSV",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16513,
+    "original_text": "JUST IN: Bitcoin cryptographer and early contributor Adam Back says he is buying more $BTC.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "Bitcoin cryptographer and early contributor Adam Back says he is buying more $BTC.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 19:01:45",
+    "status": "published",
+    "zernio_post_id": "6b11bc9fe4181a06a13a76d3",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128565406222672309",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgf1XBTjuG_",
+        "error": null
+      }
+    }
   }
 ]
