@@ -6510,5 +6510,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16523,
+    "original_text": "JUST IN: Elon Musk says \"Bitcoin's long-term future is good. It is an excellent design.\"\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Elon Musk says \"Bitcoin's long-term future is good. It is an excellent design.\"\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 23:00:52",
+    "status": "published",
+    "zernio_post_id": "6b11f4a6d8640e494cfacbb5",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128625562897780917",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggQtxvl31f",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16525,
+    "original_text": "JUST IN: Elon Musk says \"welcome to the singularity.\"\n\n@WatcherGuru",
+    "caption": "Elon Musk says \"welcome to the singularity.\"",
+    "date": "2026-12-03 23:01:19",
+    "status": "published",
+    "zernio_post_id": "6b11f4c0621ff9ab527cf77b",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128625666874634632",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggQwBtDfUX",
+        "error": null
+      }
+    }
   }
 ]
