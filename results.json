@@ -6470,5 +6470,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16518,
+    "original_text": "JUST IN: Bitcoin developers plan to introduce proposals for quantum-resistant security in January 2027.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Bitcoin developers plan to introduce proposals for quantum-resistant security in January 2027.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 22:00:50",
+    "status": "published",
+    "zernio_post_id": "6b11e692f425cba5699d45f1",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128610444843618572",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggJ0_jDgkr",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16519,
+    "original_text": "JUST IN: Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 22:01:07",
+    "status": "published",
+    "zernio_post_id": "6b11e6a8ed39b515c48803b3",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128610547486658749",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggJ6jVCLbn",
+        "error": null
+      }
+    }
   }
 ]
