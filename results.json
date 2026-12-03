@@ -5941,5 +5941,59 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16476,
+    "original_text": "JUST IN: Cloudflare CEO issues urgent warning to upgrade encryption systems following undisclosed briefing.\n\n\"Do not ignore this. Do not underestimate it…Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum.\"\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Cloudflare CEO issues urgent warning to upgrade encryption systems following undisclosed briefing.\n\n\"Do not ignore this. Do not underestimate it…Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum.\"\n\n📰",
+    "date": "2026-12-03 06:00:51",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16477,
+    "original_text": "JUST IN: Cloudflare CEO when asked if AI cracked RSA-2048 encryption, which is used to secure the internet:\n\n\"There are things worse than that.\"\n\n\"Assume anything that uses RSA or Elliptic Curve cryptography.\"\n\n@WatcherGuru",
+    "caption": "Cloudflare CEO when asked if AI cracked RSA-2048 encryption, which is used to secure the internet:\n\n\"There are things worse than that.\"\n\n\"Assume anything that uses RSA or Elliptic Curve cryptography.\"",
+    "date": "2026-12-03 06:00:51",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16478,
+    "original_text": "JUST IN: $100,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n🔴Live Crypto Liquidations \n\n@WatcherGuru",
+    "caption": "$100,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n🔴Live Crypto Liquidations",
+    "date": "2026-12-03 06:00:54",
+    "status": "published",
+    "zernio_post_id": "6b110597f835f568da073627",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128368874659725334",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgeb_bGCLfM",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16479,
+    "original_text": "JUST IN: Bitcoin crashes under $57,000 as ETH falls below $1,600\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Bitcoin crashes under $57,000 as ETH falls below $1,600\n\n📰",
+    "date": "2026-12-03 06:01:25",
+    "status": "published",
+    "zernio_post_id": "6b1105b71c67c913cd6a9d0a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128369011188457493",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgecEPigkvj",
+        "error": null
+      }
+    }
   }
 ]
