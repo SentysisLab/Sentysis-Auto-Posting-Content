@@ -6115,5 +6115,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16488,
+    "original_text": "JUST IN: 🇰🇷 South Korea delays crypto income tax for the fourth time.\n\n@WatcherGuru",
+    "caption": "🇰🇷 South Korea delays crypto income tax for the fourth time.",
+    "date": "2026-12-03 13:00:47",
+    "status": "published",
+    "zernio_post_id": "6b1167ffd36efd4c028a8b72",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128474533774373186",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfMBawF2Mc",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16489,
+    "original_text": "JUST IN: Bitcoin falls under $52,000\n\n$150,000,000 worth of crypto longs liquidated in the past 10 minutes.\n\n@WatcherGuru",
+    "caption": "Bitcoin falls under $52,000\n\n$150,000,000 worth of crypto longs liquidated in the past 10 minutes.",
+    "date": "2026-12-03 13:01:04",
+    "status": "published",
+    "zernio_post_id": "6b11681252a5cc56ad2d28ea",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128474618776170792",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfME4QDSB7",
+        "error": null
+      }
+    }
   }
 ]
