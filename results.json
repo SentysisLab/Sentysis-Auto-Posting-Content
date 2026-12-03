@@ -6249,5 +6249,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16502,
+    "original_text": "JUST IN: Binance says there is no public evidence Bitcoin or other major blockchains' cryptographic security has been compromised.\n\n\"Your funds on Binance and on-chain remain safe.\"\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Binance says there is no public evidence Bitcoin or other major blockchains' cryptographic security has been compromised.\n\n\"Your funds on Binance and on-chain remain safe.\"\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 16:00:52",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16503,
+    "original_text": "JUST IN: Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.\n\nLongs: $1.02 billion\nShorts: $153 million\n\n🔴Live Crypto Liquidations \n\n@WatcherGuru",
+    "caption": "Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.\n\nLongs: $1.02 billion\nShorts: $153 million\n\n🔴Live Crypto Liquidations",
+    "date": "2026-12-03 16:00:56",
+    "status": "published",
+    "zernio_post_id": "6b11923a77b71edd05873636",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128519888721281435",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfgqvdChS0",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16504,
+    "original_text": "JUST IN: Spot Bitcoin ETF volume surpasses $4.5 billion in the first hour of trading today.\n\n@WatcherGuru",
+    "caption": "Spot Bitcoin ETF volume surpasses $4.5 billion in the first hour of trading today.",
+    "date": "2026-12-03 16:01:36",
+    "status": "published",
+    "zernio_post_id": "6b119260d9e71d5ca8356eb5",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128520038621577355",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgfgtzujSmW",
+        "error": null
+      }
+    }
   }
 ]
