@@ -6095,5 +6095,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16487,
+    "original_text": "JUST IN: BIS study finds crypto stablecoins help strengthen the US dollar and lowers Treasury yields.\n\n@WatcherGuru",
+    "caption": "BIS study finds crypto stablecoins help strengthen the US dollar and lowers Treasury yields.",
+    "date": "2026-12-03 11:00:50",
+    "status": "published",
+    "zernio_post_id": "6b114be29898fb9171b84e22",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128444348375142535",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dge-TAdCMBG",
+        "error": null
+      }
+    }
   }
 ]
