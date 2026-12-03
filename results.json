@@ -5995,5 +5995,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16481,
+    "original_text": "JUST IN: Elon Musk warns older cryptographic protocols are \"no longer secure\" and urges everyone to upgrade their encryption.\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Elon Musk warns older cryptographic protocols are \"no longer secure\" and urges everyone to upgrade their encryption.\n\n📰",
+    "date": "2026-12-03 07:00:45",
+    "status": "published",
+    "zernio_post_id": "6b11139daafd89fdf7357842",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128383935105081527",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgei0xgjAEi",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16482,
+    "original_text": "JUST IN: Elon Musk says Bitcoin is \"safe (for now).\"\n\n📰 https://watcherguru.com\n\n@WatcherGuru",
+    "caption": "Elon Musk says Bitcoin is \"safe (for now).\"\n\n📰",
+    "date": "2026-12-03 07:01:02",
+    "status": "published",
+    "zernio_post_id": "6b1113b01c3ee856b4fcae65",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128384013362463056",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgei3Yvl9bL",
+        "error": null
+      }
+    }
   }
 ]
