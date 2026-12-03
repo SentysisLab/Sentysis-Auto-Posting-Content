@@ -5921,5 +5921,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16474,
+    "original_text": "JUST IN: 🇺🇸 Top AI & tech companies issue joint statement strongly supporting US government guidance to immediately migrate systems to quantum-resistant encryption.\n\n• Cloudflare\n• Anthropic\n• Microsoft\n• Amazon\n• OpenAI\n• Google\n• Oracle\n• Apple\n\n@WatcherGuru",
+    "caption": "🇺🇸 Top AI & tech companies issue joint statement strongly supporting US government guidance to immediately migrate systems to quantum-resistant encryption.\n\n• Cloudflare\n• Anthropic\n• Microsoft\n• Amazon\n• OpenAI\n• Google\n• Oracle\n• Apple",
+    "date": "2026-12-03 04:00:48",
+    "status": "published",
+    "zernio_post_id": "6b10e970cc91e9b25d12afd9",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128338640711401778",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgeOObIjO2Q",
+        "error": null
+      }
+    }
   }
 ]
