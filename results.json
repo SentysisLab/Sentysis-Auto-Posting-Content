@@ -6410,5 +6410,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16515,
+    "original_text": "JUST IN: 🇺🇸 NSA asks AI firms, including OpenAI and Anthropic, to halt and restrict cryptography research.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "🇺🇸 NSA asks AI firms, including OpenAI and Anthropic, to halt and restrict cryptography research.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-03 20:00:47",
+    "status": "published",
+    "zernio_post_id": "6b11ca70267717a215bd481d",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128580231422202111",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgf8FubAKgH",
+        "error": null
+      }
+    }
   }
 ]
