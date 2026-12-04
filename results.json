@@ -6737,5 +6737,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16538,
+    "original_text": "JUST IN: Nvidia ($NVDA) is reportedly expected to delay its 10-Q filing due today.\n\n@WatcherGuru",
+    "caption": "Nvidia ($NVDA) is reportedly expected to delay its 10-Q filing due today.",
+    "date": "2026-12-04 15:00:51",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16539,
+    "original_text": "JUST IN: $900 billion asset manager Bernstein predicts SpaceX $SPCX stock will nearly double as it begins sending data centers into space.\n\n@WatcherGuru",
+    "caption": "$900 billion asset manager Bernstein predicts SpaceX $SPCX stock will nearly double as it begins sending data centers into space.",
+    "date": "2026-12-04 15:00:51",
+    "status": "published",
+    "zernio_post_id": "6b12d5a4e2a99aa096cbc65d",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128867139629060241",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgh-jxuCjYE",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16540,
+    "original_text": "JUST IN: Michael Saylor says Bitcoin's quantum-resistant upgrade will protect holders and keep lost coins permanently out of circulation.\n\n@WatcherGuru",
+    "caption": "Michael Saylor says Bitcoin's quantum-resistant upgrade will protect holders and keep lost coins permanently out of circulation.",
+    "date": "2026-12-04 15:01:09",
+    "status": "published",
+    "zernio_post_id": "6b12d5b532d77816cba5b26f",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128867212035293601",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgh-l2xl1p0",
+        "error": null
+      }
+    }
   }
 ]
