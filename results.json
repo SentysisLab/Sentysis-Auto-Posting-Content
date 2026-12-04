@@ -6697,5 +6697,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16536,
+    "original_text": "JUST IN: 🇺🇸 US economy loses 6,000 jobs in November, lower than expectations.\n\nUS unemployment rate falls to 4%, lower than expectations.\n\n@WatcherGuru",
+    "caption": "🇺🇸 US economy loses 6,000 jobs in November, lower than expectations.\n\nUS unemployment rate falls to 4%, lower than expectations.",
+    "date": "2026-12-04 14:00:49",
+    "status": "published",
+    "zernio_post_id": "6b12c792dc0765c8637d1602",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128852035759997133",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgh3sSql5ID",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16537,
+    "original_text": "JUST IN: 🇺🇸 President Trump says Jensen Huang should continue running Nvidia $NVDA.\n\n\"Personally, I don't want to lose him.\"\n\n@WatcherGuru",
+    "caption": "🇺🇸 President Trump says Jensen Huang should continue running Nvidia $NVDA.\n\n\"Personally, I don't want to lose him.\"",
+    "date": "2026-12-04 14:01:04",
+    "status": "published",
+    "zernio_post_id": "6b12c7a1aeef1182edf157f7",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128852096619360532",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgh3uGKjE9_",
+        "error": null
+      }
+    }
   }
 ]
