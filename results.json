@@ -6677,5 +6677,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16535,
+    "original_text": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n@WatcherGuru",
+    "caption": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
+    "date": "2026-12-04 11:00:46",
+    "status": "published",
+    "zernio_post_id": "6b129d5e2b5a50d488fda920",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128806720856072679",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DghjFWYCCgU",
+        "error": null
+      }
+    }
   }
 ]
