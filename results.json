@@ -6657,5 +6657,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16534,
+    "original_text": "JUST IN: Hyperliquid announces it will upgrade its blockchain to quantum-resistant cryptography, citing it as a \"top priority.\"\n\n@WatcherGuru",
+    "caption": "Hyperliquid announces it will upgrade its blockchain to quantum-resistant cryptography, citing it as a \"top priority.\"",
+    "date": "2026-12-04 09:00:48",
+    "status": "published",
+    "zernio_post_id": "6b12814044d32acdca6bed27",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128776531228897789",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DghVWugDglV",
+        "error": null
+      }
+    }
   }
 ]
