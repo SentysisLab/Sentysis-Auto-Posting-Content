@@ -6597,5 +6597,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16529,
+    "original_text": "JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.\n\n@WatcherGuru",
+    "caption": "Anthropic $ANT to join Nasdaq 100 on December 21st.",
+    "date": "2026-12-04 02:00:46",
+    "status": "published",
+    "zernio_post_id": "6b121eced0fd8337c58790de",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128670822013280442",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgglSKiiNN3",
+        "error": null
+      }
+    }
   }
 ]
