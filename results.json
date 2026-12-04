@@ -6617,5 +6617,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16530,
+    "original_text": "JUST IN: 🇯🇵 Second-largest Bitcoin treasury firm Metaplanet revises its strategy to allow selling 15% of its $BTC holdings.\n\nIt also canceled plans to accumulate 100,000 Bitcoin by the end of the year.\n\n@WatcherGuru",
+    "caption": "🇯🇵 Second-largest Bitcoin treasury firm Metaplanet revises its strategy to allow selling 15% of its $BTC holdings.\n\nIt also canceled plans to accumulate 100,000 Bitcoin by the end of the year.",
+    "date": "2026-12-04 04:00:51",
+    "status": "published",
+    "zernio_post_id": "6b123af6bb4e657b4844917b",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128701059975499914",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DggzDrciMq_",
+        "error": null
+      }
+    }
   }
 ]
