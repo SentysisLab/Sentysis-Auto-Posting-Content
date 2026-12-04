@@ -6831,5 +6831,45 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16545,
+    "original_text": "JUST IN: Satoshi-era and decade-old dormant Bitcoin wallets continue to become active following NSA warning on quantum computing risks to cryptography.\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Satoshi-era and decade-old dormant Bitcoin wallets continue to become active following NSA warning on quantum computing risks to cryptography.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-04 18:00:50",
+    "status": "published",
+    "zernio_post_id": "6b12ffd223fd4af5bcc064c0",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128912432663875742",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgiTKFPDkAj",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16546,
+    "original_text": "JUST IN: 🇪🇺 European Central Bank President Christine Lagarde selected as next Chair of the World Economic Forum.\n\n@WatcherGuru",
+    "caption": "🇪🇺 European Central Bank President Christine Lagarde selected as next Chair of the World Economic Forum.",
+    "date": "2026-12-04 18:01:06",
+    "status": "published",
+    "zernio_post_id": "6b12ffe583340d018d414410",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128912523013337574",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgiTNndjK9_",
+        "error": null
+      }
+    }
   }
 ]
