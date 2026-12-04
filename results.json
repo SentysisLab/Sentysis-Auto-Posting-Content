@@ -6550,5 +6550,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16526,
+    "original_text": "JUST IN: Bitcoin 'Fear & Greed Index' falls to 6, extreme fear.\n\n@WatcherGuru",
+    "caption": "Bitcoin 'Fear & Greed Index' falls to 6, extreme fear.",
+    "date": "2026-12-04 01:01:16",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16527,
+    "original_text": "JUST IN: Ripple CEO says \"the quantum threat is real\" and accelerates plans to make $XRP quantum-resistant in 2027.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "Ripple CEO says \"the quantum threat is real\" and accelerates plans to make $XRP quantum-resistant in 2027.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-04 01:01:16",
+    "status": "published",
+    "zernio_post_id": "6b1210dc80bc22dcbbb94e4a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128655848989655449",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dggeeaqgh4A",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16528,
+    "original_text": "JUST IN: 🇺🇸 US government recently revoked Nvidia $NVDA CEO Jensen Huang's security clearance.\n\n@WatcherGuru",
+    "caption": "🇺🇸 US government recently revoked Nvidia $NVDA CEO Jensen Huang's security clearance.",
+    "date": "2026-12-04 01:01:36",
+    "status": "published",
+    "zernio_post_id": "6b1210f0aeeff543a4ae71bc",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128655931802087921",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dggeg0tiBIo",
+        "error": null
+      }
+    }
   }
 ]
