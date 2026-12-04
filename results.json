@@ -6637,5 +6637,25 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16532,
+    "original_text": "JUST IN: Cardano founder Charles Hoskinson says Satoshi Nakamoto's Bitcoin will be stolen.\n\n\"Bitcoin cannot handle this attack. It requires Satoshi to move his coins.\"\n\n❗Source: WG News Terminal \n\n@WatcherGuru",
+    "caption": "Cardano founder Charles Hoskinson says Satoshi Nakamoto's Bitcoin will be stolen.\n\n\"Bitcoin cannot handle this attack. It requires Satoshi to move his coins.\"\n\n❗Source: WG News Terminal",
+    "date": "2026-12-04 05:00:50",
+    "status": "published",
+    "zernio_post_id": "6b12490449cba08a6a4b7583",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128716160875081931",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/Dgg57GiiDGZ",
+        "error": null
+      }
+    }
   }
 ]
