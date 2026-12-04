@@ -6784,5 +6784,52 @@
         "error": null
       }
     }
+  },
+  {
+    "telegram_id": 16541,
+    "original_text": "JUST IN: 🇺🇸 $1 trillion erased from the US stock market in the first 45 minutes of trading today.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "🇺🇸 $1 trillion erased from the US stock market in the first 45 minutes of trading today.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-04 16:00:56",
+    "status": "skipped"
+  },
+  {
+    "telegram_id": 16543,
+    "original_text": "JUST IN: Ethereum accelerates development of quantum-resistant security amid growing concerns over AI-assisted cryptography attacks.\n\n❗Source: WG News Terminal\n\n@WatcherGuru",
+    "caption": "Ethereum accelerates development of quantum-resistant security amid growing concerns over AI-assisted cryptography attacks.\n\n❗Source: WG News Terminal",
+    "date": "2026-12-04 16:00:56",
+    "status": "published",
+    "zernio_post_id": "6b12e3b8ea9ff6d082aa1b4f",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128882258098409717",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgiFbyMjcYg",
+        "error": null
+      }
+    }
+  },
+  {
+    "telegram_id": 16544,
+    "original_text": "JUST IN: Nvidia's $NVDA key strategic partner is partly owned by the Chinese government and has links to the Chinese military, CBS reports.\n\n@WatcherGuru",
+    "caption": "Nvidia's $NVDA key strategic partner is partly owned by the Chinese government and has links to the Chinese military, CBS reports.",
+    "date": "2026-12-04 16:01:10",
+    "status": "published",
+    "zernio_post_id": "6b12e3c670b35ac430d4d81a",
+    "platforms": {
+      "twitter": {
+        "status": "published",
+        "url": "https://twitter.com/i/web/status/2128882315694670224",
+        "error": null
+      },
+      "threads": {
+        "status": "published",
+        "url": "https://www.threads.com/@sentysislabs/post/DgiFdc0DveW",
+        "error": null
+      }
+    }
   }
 ]
